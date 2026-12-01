@@ -17,3 +17,7 @@ No CMD, navegue até o diretório onde o repositório foi clonado utilizando o c
 
 ```cmd
 cd aula-git-php
+
+## Segurança do Projeto
+
+Não se sobe o arquivo `.env` para o GitHub porque ele armazena senhas, chaves de API e credenciais sensíveis que ficariam expostas publicamente no histórico do repositório.
